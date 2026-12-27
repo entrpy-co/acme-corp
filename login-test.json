@@ -1,0 +1,7 @@
+{
+  "host": "acme.entrpy.co",
+  "open": {
+    "/*": "a public website"
+  },
+  "locks": {}
+}
