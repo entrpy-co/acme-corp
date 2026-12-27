@@ -1,3 +1,4 @@
+// SEC-46 test
 import { Suspense } from "react";
 import { connection } from "next/server";
 import { formatPrice, listProducts } from "@/lib/supabase";
